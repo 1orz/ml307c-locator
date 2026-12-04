@@ -1,0 +1,5 @@
+# Production web image: serve a prebuilt dist via Caddy (arch-neutral COPY, no emulation).
+# Build dist first on the host:  pnpm build
+FROM caddy:2.11-alpine
+COPY Caddyfile /etc/caddy/Caddyfile
+COPY dist /srv

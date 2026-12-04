@@ -1,0 +1,5 @@
+DESIGN.md
+*.md
+.git
+.env
+.env.*

@@ -1,0 +1,105 @@
+# Production deploy template (single small VPS).
+# - Pulls prebuilt images (no build on the server). REGISTRY/TAG select the app images;
+#   MIRROR (optional) pulls the base images through a registry mirror instead of docker.io.
+# - Consumes an EXISTING MQTT broker on the external docker network `mqtt-broker_default`
+#   instead of running EMQX (see networks below).
+# - Web on port 8088 (change the mapping if 80/443 are free on your host).
+# - mem_limit on every service so the stack can share a small host with other services.
+#
+# Usage on server:  docker compose -f docker-compose.prod.yml --env-file .env.prod up -d
+name: ml307c-tracker
+
+x-img: &img ${REGISTRY:-docker.io/REPLACE_ME}/locsrv:${TAG:-latest}
+
+x-backend: &backend
+  image: *img
+  env_file: .env.prod
+  restart: unless-stopped
+  depends_on:
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_started
+
+services:
+  db:
+    image: ${MIRROR:-docker.io}/timescale/timescaledb-ha:pg17
+    environment:
+      POSTGRES_USER: locator
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: locator
+    command:
+      - postgres
+      - -c
+      - shared_buffers=48MB
+      - -c
+      - max_connections=30
+      - -c
+      - timescaledb.telemetry_level=off
+      - -c
+      - timescaledb.max_background_workers=2
+      - -c
+      - max_worker_processes=8
+    volumes:
+      - dbdata:/home/postgres/pgdata/data
+    mem_limit: 320m
+    restart: unless-stopped
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U locator -d locator"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+
+  redis:
+    image: ${MIRROR:-docker.io}/library/redis:8-alpine
+    command: ["redis-server", "--maxmemory", "16mb", "--maxmemory-policy", "allkeys-lru", "--save", ""]
+    mem_limit: 32m
+    restart: unless-stopped
+    networks: [internal]
+
+  api:
+    <<: *backend
+    command: ["--mode", "api"]
+    mem_limit: 256m # argon2id login hashing uses ~64MB per verify; headroom for a few concurrent logins
+    networks: [internal, mqtt]
+
+  ingest:
+    <<: *backend
+    command: ["--mode", "ingest"]
+    mem_limit: 64m
+    networks: [internal, mqtt]
+
+  realtime:
+    <<: *backend
+    command: ["--mode", "realtime"]
+    mem_limit: 48m
+    networks: [internal]
+
+  web:
+    image: ${REGISTRY:-docker.io/REPLACE_ME}/locsrv-web:${TAG:-latest}
+    depends_on: [api, realtime]
+    ports:
+      - "8088:80"
+    mem_limit: 32m
+    restart: unless-stopped
+    # AMap JS API security code, injected into outbound requests by Caddy so it
+    # never reaches the browser. Keep it out of the image/frontend.
+    environment:
+      AMAP_JSCODE: ${AMAP_JSCODE:-}
+    # Runtime overrides (no image rebuild):
+    #  - Caddyfile: adds the /fw firmware-package route (keep in sync with web/Caddyfile).
+    #  - fw/: put system_patch.bin here → served at http://<host>:8088/fw/<file> for device OTA.
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./fw:/srv/fw:ro
+    networks: [internal]
+
+volumes:
+  dbdata:
+
+networks:
+  internal:
+  mqtt:
+    external: true
+    name: mqtt-broker_default

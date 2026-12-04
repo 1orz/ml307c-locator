@@ -1,0 +1,47 @@
+# Serves the SPA and reverse-proxies the API + realtime WebSocket.
+:80 {
+	encode gzip
+
+	# REST API -> api service
+	handle /api/* {
+		reverse_proxy api:8080
+	}
+
+	# Realtime WebSocket -> realtime service (Caddy upgrades automatically)
+	handle /ws* {
+		reverse_proxy realtime:8080
+	}
+
+	# AMap (高德) secured-service proxy. Injects the JS API security code server-side
+	# (from $AMAP_JSCODE) so it is never shipped to the browser — the official
+	# production setup. The map key itself stays public by JS API design; restrict
+	# abuse with a domain/IP allowlist on the key in the AMap console.
+	handle /_AMapService/v4/map/styles* {
+		rewrite * /v4/map/styles?{query}&jscode={$AMAP_JSCODE}
+		reverse_proxy https://webapi.amap.com {
+			header_up Host webapi.amap.com
+		}
+	}
+	handle_path /_AMapService/* {
+		rewrite * {path}?{query}&jscode={$AMAP_JSCODE}
+		reverse_proxy https://restapi.amap.com {
+			header_up Host restapi.amap.com
+		}
+	}
+
+	# 固件 OTA 包托管：设备（cm_httpclient）按 URL 直接 GET 分块下载升级包。
+	# file_server 默认支持 HTTP Range/断点续传。
+	# 公开可下载、无鉴权（设备下载不带鉴权；固件二进制本身非机密）。
+	# 包目录经 compose 卷挂到 /srv/fw（见 server/docker-compose.prod.yml）。
+	handle_path /fw/* {
+		root * /srv/fw
+		file_server
+	}
+
+	# SPA static files with history-API fallback
+	handle {
+		root * /srv
+		try_files {path} /index.html
+		file_server
+	}
+}

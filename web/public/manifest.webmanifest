@@ -1,0 +1,14 @@
+{
+  "name": "ML307C 定位平台",
+  "short_name": "定位平台",
+  "description": "多设备实时定位、告警、轨迹回放与远程管理",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "/icon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any maskable" }
+  ]
+}

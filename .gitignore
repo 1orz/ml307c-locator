@@ -1,0 +1,37 @@
+# 厂商示例备份（非本项目代码）
+*.sdk_sample/
+SConscript.sdk_sample
+
+# 构建产物
+out/
+*.o
+*.ram.o
+*.flash.o
+*.bin
+*.elf
+*.map
+.sconsign.dblite
+
+# 系统/编辑器
+.DS_Store
+*.swp
+
+# 前端依赖与构建产物
+node_modules/
+web/node_modules/
+web/dist/
+dist/
+*.tsbuildinfo
+
+# 部署配置与密钥（只在本地，不入库；模板见 *.example*）
+.env
+.env.*
+!.env.example
+custom_main/inc/loc_secrets.h
+custom_main/inc/loc_ca_cert.h
+
+# 本地私有资料：运维手册原件、厂商手册（中移物联网版权，不得转载）、审计输出
+private/
+docs/md/
+docs/pdf/
+AUDIT_FINDINGS.json
