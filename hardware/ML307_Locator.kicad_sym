@@ -1,0 +1,1650 @@
+(kicad_symbol_lib (version 20231120) (generator "claude_ml307_gen")
+  (symbol "ML307C-GC" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (property "Reference" "U" (at 0 44.45 0)
+    (effects (font (size 1.27 1.27)) )
+  )
+  (property "Value" "ML307C-GC" (at 0 41.910000000000004 0)
+    (effects (font (size 1.27 1.27)) )
+  )
+  (property "Footprint" "ML307_Locator:ML307X_LGA109" (at 0 -41.910000000000004 0)
+    (effects (font (size 1.27 1.27)) (hide yes))
+  )
+  (property "Datasheet" "~" (at 0 -44.45 0)
+    (effects (font (size 1.27 1.27)) (hide yes))
+  )
+  (property "LCSC" "C48982540" (at 0 -46.99 0)
+    (effects (font (size 1.27 1.27)) (hide yes))
+  )
+  (property "Manufacturer" "China Mobile IoT" (at 0 -49.53 0)
+    (effects (font (size 1.27 1.27)) (hide yes))
+  )
+  (property "MPN" "ML307C-GC" (at 0 -52.07000000000001 0)
+    (effects (font (size 1.27 1.27)) (hide yes))
+  )
+    (symbol "ML307C-GC_0_1"
+      (rectangle (start -30.48 35.56) (end 30.48 -35.56)
+        (stroke (width 0.254) (type default)) (fill (type background))
+      )
+      (text "LTE Cat.1 + GNSS" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+      (text "LGA-109 17.7x15.8mm" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+    )
+    (symbol "ML307C-GC_1_1"
+    (pin power_in line (at -33.02 20.32 0) (length 2.54)
+      (name "VBAT" (effects (font (size 1.27 1.27))))
+      (number "42" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -33.02 17.78 0) (length 2.54)
+      (name "VBAT" (effects (font (size 1.27 1.27))))
+      (number "43" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -33.02 15.24 0) (length 2.54)
+      (name "USB_VBUS" (effects (font (size 1.27 1.27))))
+      (number "61" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_out line (at -33.02 12.70 0) (length 2.54)
+      (name "VDD_EXT" (effects (font (size 1.27 1.27))))
+      (number "24" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -33.02 10.16 0) (length 2.54)
+      (name "PWR_ON/OFF" (effects (font (size 1.27 1.27))))
+      (number "7" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -33.02 7.62 0) (length 2.54)
+      (name "RESET" (effects (font (size 1.27 1.27))))
+      (number "15" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -33.02 5.08 0) (length 2.54)
+      (name "BOOT_MODE" (effects (font (size 1.27 1.27))))
+      (number "82" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at -33.02 2.54 0) (length 2.54)
+      (name "WAKEUP_OUT" (effects (font (size 1.27 1.27))))
+      (number "49" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at -33.02 0.00 0) (length 2.54)
+      (name "STATE" (effects (font (size 1.27 1.27))))
+      (number "25" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at -33.02 -2.54 0) (length 2.54)
+      (name "NETLIGHT/GPIO4" (effects (font (size 1.27 1.27))))
+      (number "16" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -33.02 -5.08 0) (length 2.54)
+      (name "ADC0" (effects (font (size 1.27 1.27))))
+      (number "9" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -33.02 -7.62 0) (length 2.54)
+      (name "ADC1" (effects (font (size 1.27 1.27))))
+      (number "96" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -33.02 -10.16 0) (length 2.54)
+      (name "UART0_DTR" (effects (font (size 1.27 1.27))))
+      (number "19" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at -33.02 -12.70 0) (length 2.54)
+      (name "UART0_RI" (effects (font (size 1.27 1.27))))
+      (number "20" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at -33.02 -15.24 0) (length 2.54)
+      (name "UART0_DCD" (effects (font (size 1.27 1.27))))
+      (number "21" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at -33.02 -17.78 0) (length 2.54)
+      (name "UART0_CTS" (effects (font (size 1.27 1.27))))
+      (number "22" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -33.02 -20.32 0) (length 2.54)
+      (name "UART0_RTS" (effects (font (size 1.27 1.27))))
+      (number "23" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at -33.02 -22.86 0) (length 2.54)
+      (name "PCM_OUT" (effects (font (size 1.27 1.27))))
+      (number "33" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 33.02 30.48 180) (length 2.54)
+      (name "ANT_MAIN" (effects (font (size 1.27 1.27))))
+      (number "35" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 33.02 27.94 180) (length 2.54)
+      (name "ANT_GNSS" (effects (font (size 1.27 1.27))))
+      (number "2" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 33.02 25.40 180) (length 2.54)
+      (name "USB_DP" (effects (font (size 1.27 1.27))))
+      (number "59" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 33.02 22.86 180) (length 2.54)
+      (name "USB_DM" (effects (font (size 1.27 1.27))))
+      (number "60" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 20.32 180) (length 2.54)
+      (name "UART0_TXD" (effects (font (size 1.27 1.27))))
+      (number "18" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at 33.02 17.78 180) (length 2.54)
+      (name "UART0_RXD" (effects (font (size 1.27 1.27))))
+      (number "17" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 15.24 180) (length 2.54)
+      (name "DBG_TXD" (effects (font (size 1.27 1.27))))
+      (number "39" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at 33.02 12.70 180) (length 2.54)
+      (name "DBG_RXD" (effects (font (size 1.27 1.27))))
+      (number "38" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 10.16 180) (length 2.54)
+      (name "GNSS_TXD" (effects (font (size 1.27 1.27))))
+      (number "29" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at 33.02 7.62 180) (length 2.54)
+      (name "GNSS_RXD" (effects (font (size 1.27 1.27))))
+      (number "28" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_out line (at 33.02 5.08 180) (length 2.54)
+      (name "USIM0_VCC" (effects (font (size 1.27 1.27))))
+      (number "14" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 2.54 180) (length 2.54)
+      (name "USIM0_CLK" (effects (font (size 1.27 1.27))))
+      (number "13" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 0.00 180) (length 2.54)
+      (name "USIM0_RST" (effects (font (size 1.27 1.27))))
+      (number "12" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 33.02 -2.54 180) (length 2.54)
+      (name "USIM0_DATA" (effects (font (size 1.27 1.27))))
+      (number "11" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at 33.02 -5.08 180) (length 2.54)
+      (name "USIM0_DET" (effects (font (size 1.27 1.27))))
+      (number "79" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_out line (at 33.02 -7.62 180) (length 2.54)
+      (name "USIM1_VCC" (effects (font (size 1.27 1.27))))
+      (number "65" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 -10.16 180) (length 2.54)
+      (name "USIM1_CLK" (effects (font (size 1.27 1.27))))
+      (number "62" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 -12.70 180) (length 2.54)
+      (name "USIM1_RST" (effects (font (size 1.27 1.27))))
+      (number "63" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 33.02 -15.24 180) (length 2.54)
+      (name "USIM1_DATA" (effects (font (size 1.27 1.27))))
+      (number "64" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at 33.02 -17.78 180) (length 2.54)
+      (name "USIM1_DET" (effects (font (size 1.27 1.27))))
+      (number "77" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 33.02 -20.32 180) (length 2.54)
+      (name "GPIO0" (effects (font (size 1.27 1.27))))
+      (number "76" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 33.02 -22.86 180) (length 2.54)
+      (name "GPIO2" (effects (font (size 1.27 1.27))))
+      (number "86" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 33.02 -25.40 180) (length 2.54)
+      (name "GPIO3" (effects (font (size 1.27 1.27))))
+      (number "87" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 -27.94 180) (length 2.54)
+      (name "PWM0" (effects (font (size 1.27 1.27))))
+      (number "74" (effects (font (size 1.27 1.27))))
+    )
+    (pin output line (at 33.02 -30.48 180) (length 2.54)
+      (name "PWM1" (effects (font (size 1.27 1.27))))
+      (number "75" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -30.48 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "1" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -27.94 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "10" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -25.40 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "27" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -22.86 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "34" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -20.32 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "36" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -17.78 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "37" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -15.24 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "40" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -12.70 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "41" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -10.16 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "45" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -7.62 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "46" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -5.08 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "47" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at -2.54 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "48" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 0.00 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "70" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 2.54 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "71" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 5.08 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "72" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 7.62 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "73" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 10.16 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "88" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 12.70 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "89" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 15.24 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "90" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 17.78 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "91" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 20.32 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "92" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 22.86 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "93" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 25.40 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "94" (effects (font (size 1.27 1.27))))
+    )
+    (pin power_in line (at 27.94 -38.10 90) (length 2.54)
+      (name "GND" (effects (font (size 1.27 1.27))))
+      (number "95" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at -26.67 38.10 270) (length 2.54)
+      (name "MIC_P(A)" (effects (font (size 1.27 1.27))))
+      (number "3" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at -25.40 38.10 270) (length 2.54)
+      (name "MIC_N(A)" (effects (font (size 1.27 1.27))))
+      (number "4" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at -24.13 38.10 270) (length 2.54)
+      (name "SPK_P(A)" (effects (font (size 1.27 1.27))))
+      (number "5" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at -22.86 38.10 270) (length 2.54)
+      (name "SPK_N(A)" (effects (font (size 1.27 1.27))))
+      (number "6" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -21.59 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "8" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -20.32 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "26" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at -19.05 38.10 270) (length 2.54)
+      (name "PCM_CLK" (effects (font (size 1.27 1.27))))
+      (number "30" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at -17.78 38.10 270) (length 2.54)
+      (name "PCM_SYNC" (effects (font (size 1.27 1.27))))
+      (number "31" (effects (font (size 1.27 1.27))))
+    )
+    (pin input line (at -16.51 38.10 270) (length 2.54)
+      (name "PCM_IN" (effects (font (size 1.27 1.27))))
+      (number "32" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -15.24 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "44" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -13.97 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "50" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -12.70 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "51" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -11.43 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "52" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -10.16 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "53" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -8.89 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "54" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -7.62 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "55" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -6.35 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "56" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -5.08 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "57" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at -3.81 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "58" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at -2.54 38.10 270) (length 2.54)
+      (name "IIC1_SDA" (effects (font (size 1.27 1.27))))
+      (number "66" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at -1.27 38.10 270) (length 2.54)
+      (name "IIC1_SCL" (effects (font (size 1.27 1.27))))
+      (number "67" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 0.00 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "68" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 1.27 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "69" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 2.54 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "78" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 3.81 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "80" (effects (font (size 1.27 1.27))))
+    )
+    (pin bidirectional line (at 5.08 38.10 270) (length 2.54)
+      (name "GPIO6/KEYIN0" (effects (font (size 1.27 1.27))))
+      (number "81" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 6.35 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "83" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 7.62 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "84" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 8.89 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "85" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 10.16 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "97" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 11.43 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "98" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 12.70 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "99" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 13.97 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "100" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 15.24 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "101" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 16.51 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "102" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 17.78 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "103" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 19.05 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "104" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 20.32 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "105" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 21.59 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "106" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 22.86 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "107" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 24.13 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "108" (effects (font (size 1.27 1.27))))
+    )
+    (pin no_connect line (at 25.40 38.10 270) (length 2.54)
+      (name "RSV" (effects (font (size 1.27 1.27))))
+      (number "109" (effects (font (size 1.27 1.27))))
+    )
+    )
+  )
+  (symbol "FS8205A"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "FS8205A"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "~"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Dual N-channel MOSFET 20V 6A, common drain (pins 2/5), for Li-ion battery protection with DW01A. SOT-23-6. LCSC C2830320"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "dual nmos mosfet battery protection 8205"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "FS8205A_0_1"
+      (rectangle
+        (start -5.08 -5.08)
+        (end 5.08 5.08)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "FS8205A_1_1"
+      (pin input line
+        (at -7.62 2.54 0)
+        (length 2.54)
+        (name "G1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -7.62 -2.54 0)
+        (length 2.54)
+        (name "S1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at 7.62 2.54 180)
+        (length 2.54)
+        (name "G2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 7.62 -2.54 180)
+        (length 2.54)
+        (name "S2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -2.54 7.62 270)
+        (length 2.54)
+        (name "D1/D2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 2.54 7.62 270)
+        (length 2.54)
+        (name "D1/D2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "SIM_SMN-303"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "SIM_SMN-303"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "ML307_Locator:SIM_Nano_SMN-303"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "~"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "XunPu SMN-303 Nano SIM push-push socket, 6 contacts + card-detect switch (CD-GND closed when NO card). LCSC C266888"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "SIM nano socket"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "SIM_SMN-303_0_1"
+      (rectangle
+        (start -6.35 -7.62)
+        (end 6.35 7.62)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "SIM_SMN-303_1_1"
+      (pin power_in line
+        (at -8.89 5.08 0)
+        (length 2.54)
+        (name "VCC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "C1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -8.89 2.54 0)
+        (length 2.54)
+        (name "RST"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "C2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -8.89 0 0)
+        (length 2.54)
+        (name "CLK"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "C3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -8.89 -2.54 0)
+        (length 2.54)
+        (name "I/O"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "C7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -8.89 -5.08 0)
+        (length 2.54)
+        (name "VPP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "C6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 8.89 5.08 180)
+        (length 2.54)
+        (name "CD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "CD"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 8.89 -2.54 180)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "C5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 8.89 -5.08 180)
+        (length 2.54)
+        (name "SHIELD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "SH"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "ESDA6V8AV6"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "ESDA6V8AV6"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "~"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "5-line low-capacitance TVS array, Vrwm 5V, Cj 10pF max, SOT-563. Pin2=GND common. For SIM card ESD protection per ML307 HW manual. LCSC C3021131"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "TVS ESD array SIM"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "ESDA6V8AV6_0_1"
+      (rectangle
+        (start -5.08 -7.62)
+        (end 5.08 7.62)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "ESDA6V8AV6_1_1"
+      (pin passive line
+        (at -7.62 5.08 0)
+        (length 2.54)
+        (name "IO1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -7.62 2.54 0)
+        (length 2.54)
+        (name "IO3"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -7.62 0 0)
+        (length 2.54)
+        (name "IO4"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -7.62 -2.54 0)
+        (length 2.54)
+        (name "IO5"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -7.62 -5.08 0)
+        (length 2.54)
+        (name "IO6"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 7.62 -5.08 180)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "NS4150B"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "NS4150B"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "~"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Nsiway NS4150B 3W mono class-D audio amplifier, MSOP-8 (no EP). CTRL high=enable (VIH 1.2V). Gain=240k/Rin. LCSC C189961"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "audio amplifier class-D PA"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "NS4150B_0_1"
+      (rectangle
+        (start -7.62 -7.62)
+        (end 7.62 7.62)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "NS4150B_1_1"
+      (pin input line
+        (at -10.16 5.08 0)
+        (length 2.54)
+        (name "CTRL"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -10.16 0 0)
+        (length 2.54)
+        (name "BYPASS"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "INP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 -5.08 0)
+        (length 2.54)
+        (name "INN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 0 10.16 270)
+        (length 2.54)
+        (name "VCC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 0 -10.16 90)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 10.16 5.08 180)
+        (length 2.54)
+        (name "VoP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 10.16 -5.08 180)
+        (length 2.54)
+        (name "VoN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "ES8311"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "ES8311"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "~"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Everest ES8311 low-power mono audio CODEC, QFN-20 3x3. DVDD/PVDD 1.8V + AVDD 3.3V mixed OK. SCLK-as-MCLK via reg01[7]. CE=GND -> I2C 0x18. LCSC C962342. Default NOT populated (for ML307R-DC option)"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "audio codec i2s adc dac"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "ES8311_0_1"
+      (rectangle
+        (start -10.16 -15.24)
+        (end 10.16 15.24)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "ES8311_1_1"
+      (pin input line
+        (at -12.7 12.7 0)
+        (length 2.54)
+        (name "CCLK"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 10.16 0)
+        (length 2.54)
+        (name "CDATA"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "19"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 7.62 0)
+        (length 2.54)
+        (name "CE"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "20"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 5.08 0)
+        (length 2.54)
+        (name "MCLK"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 2.54 0)
+        (length 2.54)
+        (name "SCLK"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin bidirectional line
+        (at -12.7 0 0)
+        (length 2.54)
+        (name "LRCK"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 -2.54 0)
+        (length 2.54)
+        (name "DSDIN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at -12.7 -5.08 0)
+        (length 2.54)
+        (name "ASDOUT"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 -10.16 0)
+        (length 2.54)
+        (name "MIC1P"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "18"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 -12.7 0)
+        (length 2.54)
+        (name "MIC1N"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "17"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -2.54 17.78 270)
+        (length 2.54)
+        (name "PVDD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 2.54 17.78 270)
+        (length 2.54)
+        (name "DVDD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 7.62 17.78 270)
+        (length 2.54)
+        (name "AVDD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "11"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 12.7 10.16 180)
+        (length 2.54)
+        (name "OUTP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "12"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 12.7 7.62 180)
+        (length 2.54)
+        (name "OUTN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "13"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 12.7 2.54 180)
+        (length 2.54)
+        (name "DACVREF"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "14"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 12.7 0 180)
+        (length 2.54)
+        (name "ADCVREF"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "15"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 12.7 -2.54 180)
+        (length 2.54)
+        (name "VMID"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "16"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -2.54 -17.78 90)
+        (length 2.54)
+        (name "DGND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 2.54 -17.78 90)
+        (length 2.54)
+        (name "AGND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "10"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 7.62 -17.78 90)
+        (length 2.54)
+        (name "EP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "21"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "MIC_MEMS_Analog"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "MK"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "MIC_MEMS_Analog"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "ML307_Locator:MIC_MEMS_LMA2718_TopPort"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "~"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Analog MEMS microphone LinkMems LMA2718T421-OA5-2, top-port, -42dB, VDD 1.6-3.6V, buffered output (no bias needed, AC-couple >=1uF). LCSC C7587901"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "microphone MEMS"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "MIC_MEMS_Analog_0_1"
+      (rectangle
+        (start -5.08 -5.08)
+        (end 5.08 5.08)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "MIC_MEMS_Analog_1_1"
+      (pin output line
+        (at 7.62 0 180)
+        (length 2.54)
+        (name "OUT"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -7.62 2.54 0)
+        (length 2.54)
+        (name "VDD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -7.62 -2.54 0)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -7.62 -5.08 0)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "BMA400"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "BMA400"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_LGA:LGA-12_2x2mm_P0.5mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.bosch-sensortec.com/products/motion-sensors/accelerometers/bma400/"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Bosch BMA400 3-axis ultra-low-power accelerometer, LGA-12, I2C mode"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "accelerometer motion BMA400"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "BMA400_0_1"
+      (rectangle
+        (start -7.62 7.62)
+        (end 7.62 -7.62)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "BMA400_1_1"
+      (pin bidirectional line
+        (at -10.16 2.54 0)
+        (length 2.54)
+        (name "SDX/SDA"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 5.08 0)
+        (length 2.54)
+        (name "SCX/SCL"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "12"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "SDO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 -5.08 0)
+        (length 2.54)
+        (name "CSB"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "10"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 10.16 5.08 180)
+        (length 2.54)
+        (name "INT1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin output line
+        (at 10.16 2.54 180)
+        (length 2.54)
+        (name "INT2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -2.54 10.16 270)
+        (length 2.54)
+        (name "VDDIO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 2.54 10.16 270)
+        (length 2.54)
+        (name "VDD"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -2.54 -10.16 90)
+        (length 2.54)
+        (name "GNDIO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 2.54 -10.16 90)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin no_connect line
+        (at 5.08 -10.16 90)
+        (length 2.54)
+        (name "NC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin no_connect line
+        (at 7.62 -10.16 90)
+        (length 2.54)
+        (name "NC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "11"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+  (symbol "eSIM_MFF2"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "eSIM_MFF2"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "~"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "eSIM MFF2 (ETSI TS 102 671) DFN-8 5x6mm solder-down SIM, 1.8V Class C. Pin map: 1=GND(C5) 2=VPP(C6) 3=IO(C7) 6=CLK(C3) 7=RST(C2) 8=VCC(C1)"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "eSIM MFF2 SIM UICC"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "eSIM_MFF2_0_1"
+      (rectangle
+        (start -7.62 7.62)
+        (end 7.62 -7.62)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "eSIM_MFF2_1_1"
+      (pin bidirectional line
+        (at -10.16 2.54 0)
+        (length 2.54)
+        (name "IO"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 0 0)
+        (length 2.54)
+        (name "CLK"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "RST"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "7"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 0 10.16 270)
+        (length 2.54)
+        (name "VCC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "8"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at 0 -10.16 90)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin no_connect line
+        (at 5.08 -10.16 90)
+        (length 2.54)
+        (name "VPP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin no_connect line
+        (at 10.16 2.54 180)
+        (length 2.54)
+        (name "NC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin no_connect line
+        (at 10.16 0 180)
+        (length 2.54)
+        (name "NC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 10.16 -2.54 180)
+        (length 2.54)
+        (name "EP"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "9"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+)

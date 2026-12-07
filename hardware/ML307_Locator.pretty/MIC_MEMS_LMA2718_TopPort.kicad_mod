@@ -1,0 +1,80 @@
+(footprint "MIC_MEMS_LMA2718_TopPort"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "LinkMems LMA2718T421-OA5-2 analog MEMS microphone, 2.75x1.85x0.9mm, TOP port (no PCB hole). LCSC C7587901. Pads 0.6x0.6 pitch 1.05x1.99. No ultrasonic/water cleaning.")
+  (tags "microphone MEMS analog top-port")
+
+  (property "Reference" "REF**" (at 0 -2.3 0)
+    (layer "F.SilkS")
+    (uuid "f1513b5f-a479-4718-b143-ea7e023c7a01")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "MIC_MEMS_LMA2718_TopPort" (at 0 2.3 0)
+    (layer "F.Fab")
+    (uuid "b01ab9d9-fa9c-43c0-b285-ad204262f246")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "d2592ea4-0a86-43e2-a76a-c40bbca90f0b")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.2 -1.65)
+    (end 1.2 1.65)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "285f099d-608a-40a3-ba17-1459c84b381d")
+  )
+
+  (fp_rect
+    (start -1.03 -1.48)
+    (end 1.03 1.48)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "462942a8-9e1a-42c7-bc5a-0b8c86a4ad95")
+  )
+
+  (fp_rect
+    (start -0.925 -1.375)
+    (end 0.925 1.375)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "094d5a51-9262-40ff-b3e8-c94e282dd994")
+  )
+
+  (pad "1" smd rect
+    (at -0.525 -0.995)
+    (size 0.6 0.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "00fc8e34-e547-48ec-8782-14723aed1b48")
+  )
+
+  (pad "2" smd rect
+    (at -0.525 0.995)
+    (size 0.6 0.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "303346f7-9800-4b57-b616-ba037915de86")
+  )
+
+  (pad "3" smd rect
+    (at 0.525 0.995)
+    (size 0.6 0.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "3946aea5-6c21-4732-b579-984a40ccc682")
+  )
+
+  (pad "4" smd rect
+    (at 0.525 -0.995)
+    (size 0.6 0.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "4ea8a8d7-1476-4bb0-8528-e1a569243be6")
+  )
+
+)

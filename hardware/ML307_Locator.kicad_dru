@@ -1,0 +1,4 @@
+(version 1)
+(rule rf_pour_gap
+  (condition "B.Type == 'Zone' && (A.NetName == 'ANT_4G_FEED' || A.NetName == 'RF_4G' || A.NetName == 'GNSS_FEED' || A.NetName == 'GNSS_PATCH' || A.NetName == 'ANT_MAIN_MOD' || A.NetName == 'ANT_GNSS_MOD' || A.NetName == 'GNSS_EXT')")
+  (constraint clearance (min 0.25mm)))

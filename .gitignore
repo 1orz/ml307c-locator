@@ -35,3 +35,15 @@ private/
 docs/md/
 docs/pdf/
 AUDIT_FINDINGS.json
+
+# KiCad 本地文件（自动备份、锁文件、个人界面状态）
+hardware/*-backups/
+hardware/.history/
+hardware/*.kicad_prl
+hardware/*.lck
+hardware/~*.lck
+hardware/fp-info-cache
+hardware/_autosave-*
+hardware/*-bak
+hardware/*.dsn
+hardware/*.ses

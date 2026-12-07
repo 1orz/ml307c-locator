@@ -1,9 +1,10 @@
 # locator
 
-基于中移物联网 **ML307C-GC** 模组（OpenCPU）的蜂窝 GPS 定位器：设备固件 + 云端平台（Go 后端 + React 前端）。
+基于中移物联网 **ML307C-GC** 模组（OpenCPU）的蜂窝 GPS 定位器：硬件（KiCad PCB）+ 设备固件 + 云端平台（Go 后端 + React 前端）。
 
 | 目录 | 内容 |
 |---|---|
+| [`hardware/`](hardware/) | 定位器主板 PCB（KiCad 10，4 层 38×60 mm，含 Gerber/BOM/坐标）。见 [`hardware/README.md`](hardware/README.md) |
 | [`custom_main/`](custom_main/) | 设备固件（OpenCPU 应用层，C）。使用说明见 [`custom_main/README.md`](custom_main/README.md) |
 | [`server/`](server/) | 后端 `locsrv`（Go，PostgreSQL/TimescaleDB + Redis + MQTT）。见 [`server/README.md`](server/README.md)、[`server/DESIGN.md`](server/DESIGN.md) |
 | [`web/`](web/) | 前端（Vite + React + MUI + MapLibre）。见 [`web/README.md`](web/README.md) |
@@ -84,9 +85,15 @@ docker compose up --build     # 加 --profile demo 可启动模拟设备
 
 ## 许可证
 
-本仓库代码以 [Mozilla Public License 2.0](LICENSE) 发布。
+Copyright (c) 2026 1orz。本仓库按目录使用两种许可证：
 
-- 修改了本仓库的文件并对外分发时，需要以 MPL-2.0 公开这些文件的修改；与之组合的其他代码（包括闭源代码）不受影响。
+| 范围 | 许可证 | SPDX |
+|---|---|---|
+| 硬件设计 [`hardware/`](hardware/)（原理图、PCB、封装/符号库、Gerber、BOM 等） | [CERN Open Hardware Licence v2 – 强互惠](hardware/LICENSE) | `CERN-OHL-S-2.0` |
+| 其余全部（固件、后端、前端、工具、文档） | [Mozilla Public License 2.0](LICENSE) | `MPL-2.0` |
+
+- **硬件（CERN-OHL-S-2.0）**：修改本设计或基于它生产、销售产品（PCB / 整机）时，必须以同一许可证公开完整的设计源文件（KiCad 工程），并保留源码地址 `https://github.com/1orz/ml307c-locator`。ML307C 模组等外购器件属于许可证中的「可获得元器件」（Available Component），不要求公开其内部设计。
+- **软件（MPL-2.0）**：修改了本仓库的文件并对外分发时，需要以 MPL-2.0 公开这些文件的修改；与之组合的其他代码（包括闭源代码）不受影响。
 - **中移物联网 OpenCPU SDK 不在本仓库内，也不受本许可证约束**，其使用须遵守中移物联网的许可条款。固件编译时与 SDK 链接。
 - 第三方依赖（Go 模块、npm 包）各自遵循其许可证。
 

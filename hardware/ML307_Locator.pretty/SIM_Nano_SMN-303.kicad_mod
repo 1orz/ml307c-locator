@@ -1,0 +1,145 @@
+(footprint "SIM_Nano_SMN-303"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "XunPu SMN-303 Nano SIM push-push socket, 6 contacts + CD switch, H=1.37mm. LCSC C266888. Card mouth toward +Y; keep-out (no copper/via top layer) X[-4.7,+2.3] Y[+3.8,+13.9]. Coordinates validated against JLC production footprint + datasheet.")
+  (tags "SIM nanoSIM socket push-push SMN-303")
+
+  (property "Reference" "REF**" (at 0 -2 0)
+    (layer "F.SilkS")
+    (uuid "891508f6-d9e6-4e16-abd2-5b87cce8e593")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "SIM_Nano_SMN-303" (at 0 14.2 0)
+    (layer "F.Fab")
+    (uuid "127bbb3d-4c28-45e2-85aa-af847992d8b1")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "01150b6d-df4a-4034-952b-6d2028a9498c")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -7.3 -1)
+    (end 7.3 14.7)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "ca9c0b09-a1e4-4ea3-97d0-74af3cdffba5")
+  )
+
+  (fp_rect
+    (start -7.1 -0.8)
+    (end 7.1 13.2)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "b493ebfc-a8c7-4748-9554-abb4d9b97ba9")
+  )
+
+  (fp_rect
+    (start -7 -0.7)
+    (end 7 13.1)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "34eeab21-8631-4db1-abd6-50719e95ae40")
+  )
+
+  (pad "C3" smd rect
+    (at -4.83 0)
+    (size 0.8 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "1681d41f-af59-446b-b976-c61da01cc4f5")
+  )
+
+  (pad "C7" smd rect
+    (at -3.56 0)
+    (size 0.8 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "d1f44527-c30c-433c-9861-1bcd207e1c67")
+  )
+
+  (pad "C2" smd rect
+    (at -2.29 0)
+    (size 0.8 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "e5a75d33-6676-49a3-88ee-ff89030ae212")
+  )
+
+  (pad "C6" smd rect
+    (at -1.02 0)
+    (size 0.8 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "826e84c8-18f0-4ab5-9a28-69cd64326351")
+  )
+
+  (pad "C1" smd rect
+    (at 0.25 0)
+    (size 0.8 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "3292b483-5538-414f-8d1b-04fb1427e961")
+  )
+
+  (pad "C5" smd rect
+    (at 1.52 0)
+    (size 0.65 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "1e892219-cbe4-48c1-b007-a16756cfbc2c")
+  )
+
+  (pad "CD" smd rect
+    (at 2.47 0)
+    (size 0.65 1.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "93f5f1d6-ac02-4e32-9435-db49406564dd")
+  )
+
+  (pad "SH" smd rect
+    (at -6.5 1.34)
+    (size 1 2.1)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "ddb434be-fd1f-4a0a-b5d3-00b5467f55be")
+  )
+
+  (pad "SH" smd rect
+    (at 6.5 1.34)
+    (size 1 2.1)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "967753a2-1b48-4a69-a9be-08f2bd8f71fa")
+  )
+
+  (pad "SH" smd rect
+    (at -6.5 13.34)
+    (size 1 2.1)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "6c265f56-dca8-4d04-ab61-67ac4a8539b1")
+  )
+
+  (pad "SH" smd rect
+    (at 6.5 13.34)
+    (size 1 2.1)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "f515e07b-790f-460d-99a1-77d23fd6e245")
+  )
+
+  (pad "" np_thru_hole circle
+    (at -5 12.09)
+    (size 0.75 0.75)
+    (drill 0.75)
+    (layers "*.Cu" "*.Mask")
+    (uuid "a0b63b5b-5024-4378-ae9a-5354aab435f3")
+  )
+
+  (pad "" np_thru_hole circle
+    (at 3.5 12.09)
+    (size 0.75 0.75)
+    (drill 0.75)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f1f41b1c-6601-4b1c-a48c-a480929732a2")
+  )
+
+)
